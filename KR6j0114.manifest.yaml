@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6j0114/v1
+canonical_location: https://kanripo.org/bkk/KR6j0114/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 釋迦佛讚
+  identifiers:
+    alt_id:
+    - T19n0942
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0942.xml
+    old_id: T19n0942
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0114_000.yaml, hash: 'sha256:22660a437fa766fd384f17f2c8732e87fb28ce64423cd2d511baba4f207604ed'}
+  - {seq: 1, filename: KR6j0114_001.yaml, hash: 'sha256:e109adb1f907eff6503d0806ce27f221b411734f83768baea4e654eabdbd68fb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0114_001.markers.yaml, hash: 'sha256:e5403cac09c6bc3302051153ec452173889ed88de3a874fce453a86514ebf946'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0114_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 752
+  label: 釋迦佛讚
+  type: juan
+  level: 1
+hash: sha256:76bd884b9f171373ffb1fe971c09ada20bb0ea3d9cb14bc031d36b48a015c93e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T

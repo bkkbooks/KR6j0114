@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0114/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋迦佛讚
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0942.xml
+    old_id: T19n0942
+hash: sha256:22660a437fa766fd384f17f2c8732e87fb28ce64423cd2d511baba4f207604ed
