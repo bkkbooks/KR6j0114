@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0114_000.yaml, hash: 'sha256:22660a437fa766fd384f17f2c8732e87fb28ce64423cd2d511baba4f207604ed'}
-  - {seq: 1, filename: KR6j0114_001.yaml, hash: 'sha256:e109adb1f907eff6503d0806ce27f221b411734f83768baea4e654eabdbd68fb'}
+  - {seq: 1, filename: KR6j0114_001.yaml, hash: 'sha256:c6d8f70aafa6d4f82057405808aa70bf91c647820778262aae9a197b889bf680'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0114_001.markers.yaml, hash: 'sha256:e5403cac09c6bc3302051153ec452173889ed88de3a874fce453a86514ebf946'}
+  - {seq: 0, role: markers, filename: assets/KR6j0114_000.markers.yaml, hash: 'sha256:10265b93eae6f2e8c35833ea5aa8e883a80779a9144b2c8beeb4fe827c2d2068'}
+  - {seq: 1, role: markers, filename: assets/KR6j0114_001.markers.yaml, hash: 'sha256:f2192fe365868453935f17401c2cec02eb379489c1359d01fa4819a8a144ccd8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 釋迦佛讚
   type: juan
   level: 1
-hash: sha256:76bd884b9f171373ffb1fe971c09ada20bb0ea3d9cb14bc031d36b48a015c93e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:164b9d938660dd6f79db435fb08a747da9bd4eb6a72346d4379aa9b18dd216b0
 editions:
 - short: T
