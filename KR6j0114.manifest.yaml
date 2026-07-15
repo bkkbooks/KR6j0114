@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0114/v1
 canonical_location: https://kanripo.org/bkk/KR6j0114/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 釋迦佛讚
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0114_000.yaml, hash: 'sha256:22660a437fa766fd384f17f2c8732e87fb28ce64423cd2d511baba4f207604ed'}
-  - {seq: 1, filename: KR6j0114_001.yaml, hash: 'sha256:c6d8f70aafa6d4f82057405808aa70bf91c647820778262aae9a197b889bf680'}
+  - {seq: 1, filename: KR6j0114_001.yaml, hash: 'sha256:e109adb1f907eff6503d0806ce27f221b411734f83768baea4e654eabdbd68fb'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0114_000.markers.yaml, hash: 'sha256:10265b93eae6f2e8c35833ea5aa8e883a80779a9144b2c8beeb4fe827c2d2068'}
-  - {seq: 1, role: markers, filename: assets/KR6j0114_001.markers.yaml, hash: 'sha256:f2192fe365868453935f17401c2cec02eb379489c1359d01fa4819a8a144ccd8'}
+  - {seq: 1, role: markers, filename: assets/KR6j0114_001.markers.yaml, hash: 'sha256:cab5d264a03be2ada89fca05e7b6c2133ad377313166e311ed7522f0bd7b184f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 釋迦佛讚
   type: juan
   level: 1
-hash: sha256:164b9d938660dd6f79db435fb08a747da9bd4eb6a72346d4379aa9b18dd216b0
+hash: sha256:cdc0da8cdc571f795da9330519b14fbdc0894dc4f9d2fa5c11387367a856e863
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
